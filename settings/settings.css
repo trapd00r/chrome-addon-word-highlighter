@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #f5f5f5;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #1a1a1a;
+  font-size: 28px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 20px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+h3 {
+  margin-bottom: 10px;
+  color: #555;
+  font-size: 16px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.color-picker-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.color-picker-container label {
+  font-weight: 500;
+}
+
+#colorPicker {
+  width: 60px;
+  height: 40px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.color-display {
+  font-family: monospace;
+  font-size: 14px;
+  color: #666;
+}
+
+.add-word-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#wordInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#wordInput:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+#addWordBtn {
+  padding: 10px 20px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+#addWordBtn:hover {
+  background-color: #357abd;
+}
+
+#addWordBtn:active {
+  background-color: #2a5f94;
+}
+
+.word-list-container {
+  margin-top: 20px;
+}
+
+.word-list {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.word-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.word-item:hover {
+  background-color: #f0f0f0;
+}
+
+.word-text {
+  flex: 1;
+  font-size: 14px;
+}
+
+.remove-btn {
+  padding: 5px 12px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.remove-btn:hover {
+  background-color: #c0392b;
+}
+
+.empty-message {
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+  display: none;
+}
+
+.empty-message.show {
+  display: block;
+}
+
+.status-message {
+  padding: 12px;
+  border-radius: 4px;
+  margin-top: 20px;
+  display: none;
+  text-align: center;
+  font-size: 14px;
+}
+
+.status-message.show {
+  display: block;
+}
+
+.status-message.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-message.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
